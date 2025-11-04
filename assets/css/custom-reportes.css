@@ -1,0 +1,102 @@
+/* ====== Tarjetas KPI oscuras (estilo original) ====== */
+.card-kpi {
+  background-color: #212529; /* negro Bootstrap */
+  color: #f8f9fa;            /* texto claro */
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.3);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.card-kpi:hover {
+  background-color: #2b3035;
+  transform: translateY(-2px);
+}
+
+.card-kpi .label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.card-kpi .valor {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+/* ---------- Bajo movimiento: estilos mejorados ---------- */
+.bajo-mov-page .card-table-raised {
+  border: 0;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.bajo-mov-page .card-table-raised .card-header {
+  background: #f6f7fb;
+  border-bottom: 1px solid #e9ecf2;
+  font-weight: 600;
+}
+.bajo-mov-page table.dataTable thead th {
+  background: #0d6efd;
+  color: #fff;
+  border: 0 !important;
+}
+.bajo-mov-page table.dataTable.no-footer {
+  border-bottom: 0;
+}
+.bajo-mov-page table.dataTable tbody tr {
+  --bs-table-striped-bg: rgba(13,110,253,.03);
+}
+.bajo-mov-page table.dataTable tbody tr:hover {
+  background: rgba(13,110,253,.06) !important;
+}
+
+/* Botones de exportación en el header */
+#bmButtons .btn {
+  border-radius: 999px;
+  padding: .25rem .75rem;
+}
+
+/* ======== Tarjeta Best Seller (más integrada con el diseño oscuro) ======== */
+.best-seller {
+  background: linear-gradient(135deg, #1e293b, #0f172a); /* tonos gris azul oscuro */
+  border-left: 5px solid #ffc107;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: all .3s ease-in-out;
+}
+
+.best-seller:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+/* ===== Botones de exportación (Excel, PDF, Print) ===== */
+div.dt-buttons {
+  margin-bottom: 0.8rem;
+}
+
+div.dt-buttons .btn {
+  font-size: 0.95rem !important;  /* ← Aumenta el tamaño del texto */
+  font-weight: 700 !important;    /* ← Lo pone en negrita */
+  letter-spacing: 0.5px;          /* ← Espaciado entre letras */
+  text-transform: uppercase;      /* ← Mayúsculas */
+  border-radius: 8px;
+  border: none;
+  color: #fff !important;
+  padding: 0.5rem 1rem !important;
+  margin-right: 0.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.25);
+  transition: all 0.25s ease;
+}
+
+div.dt-buttons .buttons-excel { background-color: #198754 !important; } /* Verde Excel */
+div.dt-buttons .buttons-pdf   { background-color: #dc3545 !important; } /* Rojo PDF */
+div.dt-buttons .buttons-print { background-color: #0d6efd !important; } /* Azul Print */
+
+div.dt-buttons .btn:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+
